@@ -1,5 +1,17 @@
 ## Webbutveckling slutprojekt
 ***
+### 25/04-2019
+### Vad gjort idag?
+* Påbörjat arbete med att skapa vectorgrafik som ska pryda hemsidans nedre del(när man är längst upp)
+* Skapat en grundläggande layout
+* Skapat de olika avsnitten på sidan samt applicerat grundläggande CSS på dem så att de är positionerade korrekt
+* Skapat en bild till nova-projektet i Photoshop samt en logga
+### Vad gått fel?
+* Illustrator inlärandet
+### Vad göra nästa gång?
+* Fortsatt arbete med att styla mina "recent work" sidor och korrigera de animationerna
+* Fortsatt arbete med Illustrator och vektor grafik.
+***
 ### 11/04-2019
 ### Vad gjort idag?
 * Skapat en animerad roterande cirkel som launchar när man öppnar index sidan
