@@ -1,5 +1,15 @@
 ## Webbutveckling slutprojekt
 ***
+### 07/05-2019
+### Vad gjort idag?
+* Skapat bilder till mina nuvarande projekt (användt bla lagermaskar)
+* Korrigerade bugg på hamburgar-ikonen
+* Skapat grundläggande designen på footern
+### Vad gått fel?
+### Vad göra nästa gång?
+* Fortsatt arbet med footern där inehållet ska placeras centrerat i rader
+* Skapa en bild som representerar portfoliot under nuvarande projekt kategorin.
+***
 ### 25/04-2019
 ### Vad gjort idag?
 * Påbörjat arbete med att skapa vectorgrafik som ska pryda hemsidans nedre del(när man är längst upp)
