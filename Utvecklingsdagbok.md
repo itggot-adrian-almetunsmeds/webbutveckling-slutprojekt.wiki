@@ -1,5 +1,18 @@
 ## Webbutveckling slutprojekt
 ***
+08/05-2019
+### Vad gjort idag?
+* Färdigställt footern där man nu kan komma åt mina "sociala medier"
+* Skapat en "animerad" hamburgare meny ikon
+* Påbörjat arbetet med menyn
+### Vad gått fel?
+* transform: rotate() - har  givit mig problem där de roterande elementen inte är symetriska
+### Vad göra nästa gång?
+* Fortsatt arbete med sido-menyn där innehållet som roterats måste förskjutas till sidan när man scrolla bla.
+* Eventuellt skapa en bild som representerar portfoliot under nuvarande projekt kategorin.
+* Lägga till media querys för de bilder som redan är skapade
+* Påbörja formateringen av "säljs pitchen", där det står vad jag har att erbjuda
+***
 ### 07/05-2019
 ### Vad gjort idag?
 * Skapat bilder till mina nuvarande projekt (användt bla lagermaskar)
