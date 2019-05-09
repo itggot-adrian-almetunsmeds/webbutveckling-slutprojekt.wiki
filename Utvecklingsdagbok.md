@@ -1,6 +1,15 @@
 ## Webbutveckling slutprojekt
 ***
-08/05-2019
+### 09/05-2019
+### Vad gjort idag?
+* Färdigställt sidomenyn, för alla enheter, korrigerat alla transition/transform
+### Vad gått fel?
+### Vad göra nästa gång?
+* Eventuellt skapa en bild som representerar portfoliot under nuvarande projekt kategorin.
+* Lägga till media querys för de bilder som redan är skapade
+* Påbörja formateringen av "säljs pitchen", där det står vad jag har att erbjuda
+***
+### 08/05-2019
 ### Vad gjort idag?
 * Färdigställt footern där man nu kan komma åt mina "sociala medier"
 * Skapat en "animerad" hamburgare meny ikon
