@@ -9,6 +9,7 @@
 * Skapat felmeddelanden om man försöker skicka iväg formuläret på contact me med felaktiga uppgifter ( Inget ämne eller ogiltlig e-post adress)
 ### Vad gått fel?
 * Att beräkna hur translate(x,y) skulle konfigureras för att få till meny krysset
+* Skapandet av vektor grafik för att placera under min "profil" bild. Den ideén har nu slopats.
 ### Vad göra nästa gång?
 * Enhetsanpassa bilder
 * Film
