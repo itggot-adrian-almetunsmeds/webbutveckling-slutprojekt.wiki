@@ -8,12 +8,11 @@
 * Gjort texten under "contact me" på första sidan läsbar genom att minska ned fontvikten
 * Stylat och lagt till inehåll i "Who am I" & "What do I offer"
 * Skapat felmeddelanden om man försöker skicka iväg formuläret på contact me med felaktiga uppgifter ( Inget ämne eller ogiltlig e-post adress)
+* Enhetsanpassat bilder
 ### Vad gått fel?
 * Att beräkna hur translate(x,y) skulle konfigureras för att få till meny krysset
 * Skapandet av vektor grafik för att placera under min "profil" bild. Den ideén har nu slopats.
 ### Vad göra nästa gång?
-* Enhetsanpassa bilder
-* Film
 ***
 ### 09/05-2019
 ### Vad gjort idag?
@@ -42,6 +41,7 @@
 * Skapat bilder till mina nuvarande projekt (användt bla lagermaskar)
 * Korrigerade bugg på hamburgar-ikonen
 * Skapat grundläggande designen på footern
+* Mindre ändringar på skissen i figma (länkad längst ned) där menyn har bearbetats om
 ### Vad gått fel?
 ### Vad göra nästa gång?
 * Fortsatt arbet med footern där inehållet ska placeras centrerat i rader
@@ -63,7 +63,7 @@
 ### Vad gjort idag?
 * Skapat en animerad roterande cirkel som launchar när man öppnar index sidan
 * Skapat en header
-* Lagt till första html contentet på index sidan
+* Lagt till första html inehållet på index(första) sidan
 ### Vad gått fel?
 * Jag blir utlåst från mina filer!
 ### Vad göra nästa gång?
