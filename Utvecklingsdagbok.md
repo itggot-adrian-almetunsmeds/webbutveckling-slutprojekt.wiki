@@ -1,4 +1,17 @@
 ## Webbutveckling slutprojekt
+*** 12/05-2019
+### Vad gjort idag?
+* Korrigerat meny ikonen så att den roterar runt sin centrum punkt och inte runt sitt hörn
+* Korrigerat fontstorleken på meny alternativen för olika enhetre
+* Mindre korrigeringar av whitespace (darkspace?)
+* Gjort texten under "contact me" på första sidan läsbar genom att minska ned fontvikten
+* Stylat och lagt till inehåll i "Who am I" & "What do I offer"
+* Skapat felmeddelanden om man försöker skicka iväg formuläret på contact me med felaktiga uppgifter ( Inget ämne eller ogiltlig e-post adress)
+### Vad gått fel?
+* Att beräkna hur translate(x,y) skulle konfigureras för att få till meny krysset
+### Vad göra nästa gång?
+* Enhetsanpassa bilder
+* Film
 ***
 ### 09/05-2019
 ### Vad gjort idag?
