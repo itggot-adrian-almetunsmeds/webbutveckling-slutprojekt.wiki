@@ -1,5 +1,6 @@
 ## Webbutveckling slutprojekt
-*** 12/05-2019
+*** 
+### 12/05-2019
 ### Vad gjort idag?
 * Korrigerat meny ikonen så att den roterar runt sin centrum punkt och inte runt sitt hörn
 * Korrigerat fontstorleken på meny alternativen för olika enhetre
