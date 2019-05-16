@@ -1,17 +1,23 @@
 ## Webbutveckling slutprojekt
-*** 
+***
+### 16/05-2019
+### Vad gjort idag?
+* Ändrat loading-screenen till att visas tills dess att sidan har laddat klart.
+### Vad gått fel?
+### Vad göra nästa gång? 
+***
 ### 12/05-2019
 ### Vad gjort idag?
 * Korrigerat meny ikonen så att den roterar runt sin centrum punkt och inte runt sitt hörn
-* Korrigerat fontstorleken på meny alternativen för olika enhetre
+* Korrigerat fontstorleken på meny alternativen för olika enheter
 * Mindre korrigeringar av whitespace (darkspace?)
 * Gjort texten under "contact me" på första sidan läsbar genom att minska ned fontvikten
 * Stylat och lagt till inehåll i "Who am I" & "What do I offer"
 * Skapat felmeddelanden om man försöker skicka iväg formuläret på contact me med felaktiga uppgifter ( Inget ämne eller ogiltlig e-post adress)
-* Enhetsanpassat bilder
+* Enhetsanpassat bilder (PhotoShoppande)
 ### Vad gått fel?
 * Att beräkna hur translate(x,y) skulle konfigureras för att få till meny krysset
-* Skapandet av vektor grafik för att placera under min "profil" bild. Den ideén har nu slopats.
+* Skapandet av vektor grafik för att placera under min "profil" bild i Illustator. Den ideén har nu slopats.
 ### Vad göra nästa gång?
 ***
 ### 09/05-2019
@@ -49,21 +55,21 @@
 ***
 ### 25/04-2019
 ### Vad gjort idag?
-* Påbörjat arbete med att skapa vectorgrafik som ska pryda hemsidans nedre del(när man är längst upp)
+* Påbörjat arbetet med att skapa vektorgrafik som ska pryda hemsidans nedre del(när man är längst upp)
 * Skapat en grundläggande layout
-* Skapat de olika avsnitten på sidan samt applicerat grundläggande CSS på dem så att de är positionerade korrekt
+* Skapat de olika avsnitten på sidan samt applicerat grundläggande CSS på dem så att de är positionerade korrekt relativt varandra
 * Skapat en bild till nova-projektet i Photoshop samt en logga
 ### Vad gått fel?
 * Illustrator inlärandet
 ### Vad göra nästa gång?
-* Fortsatt arbete med att styla mina "recent work" sidor och korrigera de animationerna
+* Fortsatt arbete med att styla mina "recent work" sidor och korrigera de transitionsarna
 * Fortsatt arbete med Illustrator och vektor grafik.
 ***
 ### 11/04-2019
 ### Vad gjort idag?
 * Skapat en animerad roterande cirkel som launchar när man öppnar index sidan
-* Skapat en header
-* Lagt till första html inehållet på index(första) sidan
+* Skapat en grundläggande header
+* Lagt till första html innehållet på index(första) sidan
 ### Vad gått fel?
 * Jag blir utlåst från mina filer!
 ### Vad göra nästa gång?
